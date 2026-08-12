@@ -9,19 +9,26 @@
     :root{color-scheme:light;--ink:#171717;--soft:#5b5b5b;--rule:#d8d8d8;--paper:#fff;--wash:#f5f5f3}
     *{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;line-height:1.75}
     main{width:min(760px,calc(100% - 32px));margin:32px auto;padding:32px;background:var(--paper);border:1px solid var(--rule);border-radius:16px}
-    h1{font-size:2rem;line-height:1.35;margin:0 0 20px}h2{font-size:1.25rem;margin:32px 0 12px}p,li{font-size:1rem}a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
+    h1{font-size:2rem;line-height:1.35;margin:0 0 20px;overflow-wrap:anywhere}h2{font-size:1.25rem;margin:32px 0 12px}p,li{font-size:1rem}a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
     .lead{font-size:1.1rem}.note{color:var(--soft)}nav{display:grid;gap:12px;margin-top:20px}nav a{display:block;padding:14px 16px;border:1px solid var(--rule);border-radius:10px;text-decoration:none;font-weight:700}
     footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);color:var(--soft);font-size:.9rem}@media(max-width:560px){main{margin:16px auto;padding:22px}h1{font-size:1.65rem}}
   </style>
 </head>
 <body><main>
   <h1>Voicewright サポート</h1>
+  <p><a href="en/index.html" lang="en">English support</a></p>
   <p class="lead">Voicewright は、話した言葉を端末内で文字にし、読みやすい文章へ整える音声入力アプリです。</p>
   <p>音声・文字起こし・履歴は、開発者が管理する外部サーバーへ送信しません。</p>
 
   <h2>お問い合わせ</h2>
   <p>不具合、ご質問、ご要望は <a href="mailto:satoki252595+voicewright@gmail.com">satoki252595+voicewright@gmail.com</a> までお送りください。</p>
-  <p class="note">差し支えない範囲で、端末の機種、OSとVoicewrightのバージョン、発生した問題と直前の操作をお知らせください。音声や文字起こし本文など、個人的な内容を添付する必要はありません。</p>
+  <p class="note">差し支えない範囲で、iPhone、iPadまたはAndroid端末の機種、OSとVoicewrightのバージョン、発生した問題と直前の操作をお知らせください。音声や文字起こし本文など、個人的な内容を添付する必要はありません。</p>
+
+  <h2>バージョン1.1</h2>
+  <p>端末の言語が日本語以外の場合の英語UI、端末に合わせた音声認識・文章整形、分野とユーザー辞書による補正、共有を追加します。iPhone・iPadでは、ショートカットなどから録音画面へすばやく移動できます。ロック画面からは録音画面を開くだけで、録音を自動開始しません。音声と文章を開発者の外部サーバーへ送らない設計は変わりません。</p>
+  <nav aria-label="リリース情報">
+    <a href="release-notes.html">バージョン1.1のリリースノート</a>
+  </nav>
 
   <h2>法的情報</h2>
   <nav aria-label="法的情報">

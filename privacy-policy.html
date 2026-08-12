@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Voicewright プライバシーポリシー</title>
   <style>
-    :root{color-scheme:light;--ink:#171717;--soft:#5b5b5b;--rule:#d8d8d8;--paper:#fff;--wash:#f5f5f3}*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;line-height:1.8}main{width:min(760px,calc(100% - 32px));margin:32px auto;padding:32px;background:var(--paper);border:1px solid var(--rule);border-radius:16px}h1{font-size:2rem;line-height:1.35;margin:0 0 8px}h2{font-size:1.2rem;margin:30px 0 10px}p,li{font-size:1rem}.date{color:var(--soft)}a{color:var(--ink);text-underline-offset:3px}.back{display:inline-block;margin-bottom:22px}footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);color:var(--soft);font-size:.9rem}@media(max-width:560px){main{margin:16px auto;padding:22px}h1{font-size:1.55rem}}
+    :root{color-scheme:light;--ink:#171717;--soft:#5b5b5b;--rule:#d8d8d8;--paper:#fff;--wash:#f5f5f3}*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;line-height:1.8}main{width:min(760px,calc(100% - 32px));margin:32px auto;padding:32px;background:var(--paper);border:1px solid var(--rule);border-radius:16px}h1{font-size:2rem;line-height:1.35;margin:0 0 8px;overflow-wrap:anywhere}h2{font-size:1.2rem;margin:30px 0 10px}p,li{font-size:1rem}.date{color:var(--soft)}a{color:var(--ink);text-underline-offset:3px;overflow-wrap:anywhere}.back{display:inline-block;margin-bottom:22px}footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);color:var(--soft);font-size:.9rem}@media(max-width:560px){main{margin:16px auto;padding:22px}h1{font-size:1.55rem}}
   </style>
 </head>
 <body><main>
-  <a class="back" href="index.html">← サポートへ戻る</a>
+  <p class="back"><a href="index.html">← サポートへ戻る</a> <span aria-hidden="true">·</span> <a href="en/privacy-policy.html" lang="en">English</a></p>
   <h1>Voicewright プライバシーポリシー</h1>
-  <p class="date">制定日: 2026年6月10日<br>最終改定日: 2026年8月11日</p>
+  <p class="date">制定日: 2026年6月10日<br>最終改定日: 2026年8月12日</p>
   <p>Voicewright（以下「本アプリ」）の運営者は「はぴまね」（Google Play 上の開発者表示名。以下「開発者」）です。本アプリは、ユーザーの音声、文字起こし、整形した文章または履歴を、開発者が管理する外部サーバーへ送信しません。</p>
 
   <h2>1. 開発者が収集しない情報と端末内処理</h2>
@@ -26,14 +26,16 @@
   <h2>2. 通信が発生する場合</h2>
   <p>本アプリの機能に伴い、次の通信が発生します。いずれの通信にも、ユーザーの音声、文字起こし、整形した文章または履歴は含まれません。開発者は、音声や文章を処理する外部サーバーを運用していません。</p>
   <ul>
-    <li><strong>モデルデータの取得:</strong> 音声認識モデルを GitHub から、文章整形モデルを Hugging Face から取得します。初回取得・再取得とも、開始前に容量を表示し、ユーザーが開始を選んだ場合だけ行います。取得先では、通信に通常伴う IP アドレスと接続日時、およびサービスや接続方法に応じて端末の種類、OS、アプリのバージョンまたは User-Agent 等の技術情報を自動記録し、地域の推定、サービス提供またはセキュリティ等に利用する場合があります。配布元およびその配信基盤による取扱いは、<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a> と <a href="https://huggingface.co/privacy">Hugging Face Privacy Policy</a> をご確認ください。</li>
+    <li><strong>Voicewright互換モデルデータの取得:</strong> 音声認識モデルを GitHub から、文章整形モデルを Hugging Face から取得します。初回取得・再取得とも、開始前に容量を表示し、ユーザーが開始を選んだ場合だけ行います。取得先では、通信に通常伴う IP アドレスと接続日時、およびサービスや接続方法に応じて端末の種類、OS、アプリのバージョンまたは User-Agent 等の技術情報を自動記録し、地域の推定、サービス提供またはセキュリティ等に利用する場合があります。配布元およびその配信基盤による取扱いは、<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a> と <a href="https://huggingface.co/privacy">Hugging Face Privacy Policy</a> をご確認ください。</li>
+    <li><strong>Appleのオンデバイスモデル:</strong> 対応するiPhoneまたはiPadでは、iOSが管理する音声認識またはApple Intelligenceのモデルを使用する場合があります。音声と文章の処理は端末内で行われます。必要なシステムモデルの取得・更新はAppleが管理し、通信にユーザーの録音音声、文字起こし、整形した文章または履歴を含めません。利用できない場合は、本アプリが管理する端末内モデルを使用することを画面上で明示します。</li>
     <li><strong>プレミアムの購入・復元・契約状態の確認:</strong> Apple の App Store または Google Play の購入処理を利用します。本アプリは、商品 ID と購入・契約状態をストアから受け取り、プレミアム機能の利用可否を端末内に保存します。Android 版の Google Play Billing は、購入処理の提供・維持・改善のため、購入情報の照会・復元・購入フロー等の操作イベント、応答コード・処理時間、および Billing SDK・アプリ・OS のバージョン、端末機種、通信種別等の限定的な技術情報を Google へ送信する場合があります。これらに録音音声、文字起こし、整形した文章または履歴は含まれません。クレジットカード番号、銀行口座、その他の支払手段情報は Apple または Google が管理し、本アプリおよび開発者は受け取りません。取引・売上に関する情報は、精算、サポート、法令遵守等のため各ストアから開発者に提供される場合があります。詳しくは <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> と <a href="https://policies.google.com/privacy">Google Privacy Policy</a> をご確認ください。</li>
   </ul>
   <p>モデルデータの取得には HTTPS を使用します。Android 版では、暗号化されていない平文 HTTP 通信をアプリ設定でも禁止しています。</p>
 
   <h2>3. 端末内に保存する情報</h2>
   <ul>
-    <li>コピー方法、整え方、認識言語などの設定</li>
+    <li>コピー方法、整え方、認識言語、文章の分野などの設定</li>
+    <li>ユーザー辞書に登録した、聞き取られる表記と希望する表記の組み合わせ</li>
     <li>文字起こし・整形結果の履歴（録音音声ファイルは含みません）</li>
     <li>無料プランの1日の利用時間とプレミアムの購入状態</li>
     <li>取得した音声認識・文章整形モデル</li>
@@ -44,6 +46,7 @@
 
   <h2>4. 第三者への送信・販売</h2>
   <p>ユーザーの音声、文字起こし、整形した文章または履歴を第三者へ送信・販売しません。モデル取得時の通常の接続情報と、ストアでの購入・契約に関する情報は、第2項のとおり各事業者が取り扱います。各事業者が保有する情報への開示・削除等の請求は、それぞれのプライバシーポリシーをご確認ください。</p>
+  <p>ユーザーが共有機能で送信先のアプリまたはサービスを選んだ場合に限り、選んだ文章をOSの共有機能からその送信先へ渡します。送信先での取扱いには、その事業者のプライバシーポリシーが適用されます。</p>
 
   <h2>5. お子さまの利用</h2>
   <p>本アプリは、お子さまを主な対象として設計されたサービスではありません。年齢にかかわらず、音声や文章の端末内処理および外部通信の取扱いは本ポリシーのとおりです。</p>
