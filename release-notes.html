@@ -3,21 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Voicewright 1.1 リリースノート</title>
-  <meta name="description" content="Voicewright 1.1 の新機能とプライバシー情報">
+  <title>Voicewright 1.0 リリースノート</title>
+  <meta name="description" content="Voicewright 1.0 の機能とプライバシー情報">
   <style>
     :root{color-scheme:light;--ink:#171717;--soft:#5b5b5b;--rule:#d8d8d8;--paper:#fff;--wash:#f5f5f3}*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;line-height:1.8}main{width:min(760px,calc(100% - 32px));margin:32px auto;padding:32px;background:var(--paper);border:1px solid var(--rule);border-radius:16px}h1{font-size:2rem;line-height:1.35;margin:0 0 8px;overflow-wrap:anywhere}h2{font-size:1.2rem;margin:30px 0 10px}p,li{font-size:1rem}.date{color:var(--soft)}a{color:var(--ink);text-underline-offset:3px;overflow-wrap:anywhere}.back{display:inline-block;margin-bottom:22px}footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);color:var(--soft);font-size:.9rem}@media(max-width:560px){main{margin:16px auto;padding:22px}h1{font-size:1.55rem}}
   </style>
 </head>
 <body><main>
   <p class="back"><a href="index.html">← サポートへ戻る</a> <span aria-hidden="true">·</span> <a href="en/release-notes.html" lang="en">English</a></p>
-  <h1>Voicewright 1.1</h1>
-  <p class="date">公開予定: 2026年</p>
+  <h1>Voicewright 1.0</h1>
+  <p class="date">初回App Store公開予定: 2026年</p>
 
   <h2>声から文章まで、より短く</h2>
   <ul>
     <li>端末の言語が日本語なら日本語、それ以外なら英語で、画面・案内・アクセシビリティ表示を提供します。</li>
     <li>iOS 26以降の対応端末では、OS側ですでに準備済みのAppleオンデバイス音声認識・文章整形モデルを利用できます。利用できない端末では、従来の端末内モデルを画面上で明示して使用します。</li>
+    <li>日本語の互換音声認識モデルを見直し、開始直後と停止直前の発話を保持できるモデルを通常端末の既定にしました。低メモリ端末では、軽量モデルを引き続き使用します。</li>
+    <li>iPhone・iPadの録音経路は、停止直前の音声をすべて文字起こしへ渡し終えてから録音を閉じるよう改善しました。</li>
+    <li>文章整形は、数字・単位・否定・確認語・固有名詞などの欠落や改変を検出した場合、誤った整形結果を採用せず原文を残します。</li>
     <li>「分野と用語の補正」で文章の分野を選び、固有名詞やよく使う言葉の表記を端末内の辞書へ登録できます。</li>
     <li>結果をコピーするだけでなく、共有シートからメモ、メールなどへ直接渡せます。</li>
     <li>iPhone・iPadでは、ショートカット、対応端末のアクションボタン、ロック画面からVoicewrightを開けます。ロック画面からは録音画面を開くだけで、録音を自動開始しません。</li>
